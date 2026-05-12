@@ -1,0 +1,18 @@
+{
+  "name": "catawiki-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript automation assignment for Catawiki search and lot details flows",
+  "scripts": {
+    "test": "playwright test",
+    "test:desktop": "playwright test --project=desktop",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "codegen": "playwright codegen https://www.catawiki.com/en/",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.19.40",
+    "typescript": "^5.4.0"
+  }
+}
